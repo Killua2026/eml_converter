@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.pdf
+output/
